@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PeakManager - How Much Manager Are You?</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: linear-gradient(135deg, #0070C0, #00B0F0);
+            color: #003366;
+            font-family: "Chalkboard SE", "Comic Sans MS", "Marker Felt", cursive;
+            font-size: 15px;
+            line-height: 1.6;
+            padding: 40px 20px;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        .slide {
+            background: white;
+            border: 4px solid #003366;
+            border-radius: 4px;
+            padding: 32px 24px;
+            box-shadow: 6px 6px 0px rgba(0,0,0,0.3);
+            position: relative;
+        }
+        .slide-number {
+            position: absolute;
+            top: 8px;
+            right: 12px;
+            background: #FFFF00;
+            border: 1px solid #000;
+            padding: 2px 8px;
+            font-size: 11px;
+            color: #000;
+        }
+        h1 {
+            color: #003366;
+            font-size: 32px;
+            text-align: center;
+            padding: 12px 0 4px 0;
+            text-shadow: 2px 2px 0px rgba(0,0,0,0.15);
+            transform: rotate(-1.5deg);
+        }
+        .tagline {
+            text-align: center;
+            color: #FF0000;
+            padding: 0 0 20px 0;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        h2 {
+            color: #003366;
+            font-size: 18px;
+            padding: 20px 0 8px 0;
+            border-bottom: 2px solid #FFD700;
+            margin-bottom: 8px;
+        }
+        p {
+            color: #333;
+            padding: 6px 0;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            color: #333;
+            padding: 4px 0;
+        }
+        ul li::before {
+            content: "\25CF ";
+            color: #FF0000;
+            font-weight: bold;
+        }
+        a {
+            color: #0070C0;
+            font-weight: bold;
+        }
+        a:hover {
+            color: #FF0000;
+        }
+        .links {
+            padding-top: 20px;
+            font-size: 14px;
+            border-top: 2px dashed #FFD700;
+            margin-top: 16px;
+        }
+        .links a {
+            display: inline-block;
+            margin-right: 24px;
+            text-decoration: none;
+            background: #003366;
+            color: #FFD700;
+            padding: 4px 12px;
+            border-radius: 4px;
+        }
+        .links a:hover {
+            background: #FF0000;
+            color: white;
+        }
+        .confidential {
+            text-align: center;
+            font-size: 10px;
+            color: #999;
+            padding-top: 16px;
+        }
+        .badge {
+            display: inline-block;
+            background: #FF0000;
+            color: white;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: bold;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+        .footer-bar {
+            background: rgba(0,51,102,0.08);
+            text-align: center;
+            font-size: 11px;
+            color: #666;
+            padding: 6px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="slide">
+    <div class="slide-number">SLIDE 1 OF 1</div>
+
+    <h1>PeakManager&#8482;</h1>
+    <div class="tagline">How Much Manager Are You?</div>
+
+    <p>A satirical quiz app that measures your Manager Energy on a scale of 0 to 100. Answer ten scenario-based questions drawn from the corporate trenches, receive your score, your rank, and a certificate suitable for framing (or shredding).</p>
+
+    <p>Derived from <a href="https://medium.com/the-grand-game-of-software-engineering" target="_blank" rel="noopener">The Grand Game of Software Engineering</a> on Medium.</p>
+
+    <h2><span class="badge">1</span> FEATURES</h2>
+    <ul>
+        <li>420 scenario-based management questions across 42 categories</li>
+        <li>Ten random questions per session &mdash; never the same quiz twice</li>
+        <li>Four answers per question, each with a unique Manager Energy score</li>
+        <li>Detailed rationale explaining why each answer is peak management (or not)</li>
+        <li>Rank system from &ldquo;Intern&rdquo; to &ldquo;Founder Who Won't Let Go&rdquo;</li>
+        <li>Shareable certificate of achievement with fake signatures</li>
+        <li>Eject button for those who lack commitment (you will be defenestrated)</li>
+        <li>Tip jar &mdash; fund the developer's caffeine dependency</li>
+        <li>Deliberately terrible PowerPoint aesthetic throughout</li>
+        <li>No accounts, no tracking, no synergy required</li>
+    </ul>
+
+    <h2><span class="badge">2</span> SUPPORT</h2>
+    <p>Need help with PeakManager? Whether you have a question, want to request a feature, or need to report a problem:</p>
+    <ul>
+        <li><a href="https://github.com/FractalDoctor/PeakManager/issues/new?labels=question&template=blank" target="_blank" rel="noopener">Ask a question</a> &mdash; get help with using PeakManager</li>
+        <li><a href="https://github.com/FractalDoctor/PeakManager/issues/new?labels=bug" target="_blank" rel="noopener">Report a bug</a> &mdash; let us know if something isn't working</li>
+        <li><a href="https://github.com/FractalDoctor/PeakManager/issues/new?labels=enhancement" target="_blank" rel="noopener">Request a feature</a> &mdash; suggest improvements or new functionality</li>
+    </ul>
+    <p>You can also browse <a href="https://github.com/FractalDoctor/PeakManager/issues" target="_blank" rel="noopener">existing issues</a> to see if your question has already been answered.</p>
+
+    <div class="links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://github.com/FractalDoctor/PeakManager/issues">Support &amp; Issues</a>
+    </div>
+
+    <div class="footer-bar">Confidential &bull; Draft v7.2 &bull; Do Not Distribute</div>
+    <div class="confidential">PeakManager&trade; is not endorsed by any actual managers. Any resemblance to real corporate behaviour is entirely intentional.</div>
+</div>
+
+</body>
+</html>
